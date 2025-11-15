@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meals for £5 or Less</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fafafa; color: #333; }
+    header { background: #4caf50; padding: 20px; color: white; text-align: center; }
+    nav { background: #333; padding: 10px; }
+    nav a { color: white; margin-right: 15px; text-decoration: none; font-weight: bold; }
+    .container { max-width: 900px; margin: 20px auto; padding: 0 20px; }
+    .recipe-card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    h2 { margin-top: 0; }
+    footer { background: #333; color: white; padding: 20px; text-align: center; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Meals for £5 or Less</h1>
+  <p>Delicious, affordable recipes to feed a family of four on a tight budget.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#recipes">Recipes</a>
+  <a href="#submit">Submit a Recipe</a>
+  <a href="#about">About</a>
+</nav>
+
+<div class="container" id="home">
+  <h2>Featured Recipes</h2>
+
+  <div class="recipe-card">
+    <h3>Budget Spaghetti Bolognese (£4.20)</h3>
+    <p>A hearty, family-friendly classic made using low-cost ingredients.</p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Chicken & Veg Traybake (£3.80)</h3>
+    <p>Easy, flavourful oven dish with minimal prep time.</p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Lentil & Vegetable Curry (£2.90)</h3>
+    <p>A nutritious, plant-based recipe that stretches ingredients further.</p>
+  </div>
+</div>
+
+<div class="container" id="recipes">
+  <h2>Recipes</h2>
+
+  <div class="recipe-card">
+    <h3>Budget Spaghetti Bolognese (£4.20)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep Time:</strong> 10 mins<br><strong>Cook Time:</strong> 25 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>500g spaghetti – £0.70</li>
+      <li>300g frozen mince – £1.60</li>
+      <li>1 onion – £0.20</li>
+      <li>2 tins chopped tomatoes – £0.80</li>
+      <li>1 stock cube – £0.10</li>
+      <li>Mixed herbs – £0.10</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Boil spaghetti according to packet instructions.</li>
+      <li>Fry onion, add mince and cook until browned.</li>
+      <li>Add tomatoes, stock cube, herbs, and simmer 15 mins.</li>
+      <li>Mix with spaghetti and serve.</li>
+    </ol>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Chicken & Veg Traybake (£3.80)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep Time:</strong> 10 mins<br><strong>Cook Time:</strong> 40 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>4 chicken thighs – £1.80</li>
+      <li>4 potatoes – £0.50</li>
+      <li>3 carrots – £0.30</li>
+      <li>1 onion – £0.20</li>
+      <li>Oil & seasoning – £0.20</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Preheat oven to 200°C.</li>
+      <li>Chop veg and spread in a tray.</li>
+      <li>Place chicken on top, drizzle oil, season.</li>
+      <li>Bake 40 mins until golden.</li>
+    </ol>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Lentil & Vegetable Curry (£2.90)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep Time:</strong> 10 mins<br><strong>Cook Time:</strong> 25 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>300g red lentils – £0.70</li>
+      <li>1 onion – £0.20</li>
+      <li>Frozen mixed veg – £1.00</li>
+      <li>1 tin coconut milk – £0.80</li>
+      <li>Curry powder – £0.20</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Rinse lentils thoroughly.</li>
+      <li>Fry onion and curry powder.</li>
+      <li>Add lentils, coconut milk, and 400ml water.</li>
+      <li>Add veg and simmer 20 minutes.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="container" id="submit">
+  <h2>Submit a Recipe</h2>
+  <p>Email us your budget-friendly recipe ideas to be featured on the site.</p>
+</div>
+
+<div class="container" id="about">
+  <h2>About</h2>
+  <p>This project shares affordable meals for families looking to eat well on a budget. All recipes cost £5 or less and feed four people.</p>
+</div>
+
+<footer>
+  <p>&copy; 2025 Meals for £5 or Less</p>
+</footer>
+
+  
+  <!-- Additional Recipes -->
+  <div class="recipe-card">
+    <h3>Cheesy Potato Bake (£3.40)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep:</strong> 10 mins<br><strong>Cook:</strong> 35 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>1kg potatoes – £1.00</li>
+      <li>1 onion – £0.20</li>
+      <li>150g cheese – £1.20</li>
+      <li>Butter & seasoning – £0.20</li>
+      <li>Milk – £0.80</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Slice potatoes thinly.</li>
+      <li>Layer in a dish with onions, butter, and seasoning.</li>
+      <li>Pour milk over; top with cheese.</li>
+      <li>Bake 35 minutes at 190°C.</li>
+    </ol>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Egg Fried Rice (£2.60)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep:</strong> 5 mins<br><strong>Cook:</strong> 10 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>500g rice – £0.60</li>
+      <li>4 eggs – £0.70</li>
+      <li>Frozen peas – £0.50</li>
+      <li>Soy sauce – £0.40</li>
+      <li>Oil – £0.20</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Boil rice and let cool.</li>
+      <li>Scramble eggs and set aside.</li>
+      <li>Fry rice in oil; add peas and eggs.</li>
+      <li>Add soy sauce and stir well.</li>
+    </ol>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Beef & Bean Chilli (£4.70)</h3>
+    <p><strong>Feeds:</strong> 4<br><strong>Prep:</strong> 10 mins<br><strong>Cook:</strong> 30 mins</p>
+    <h4>Ingredients</h4>
+    <ul>
+      <li>300g mince – £1.60</li>
+      <li>1 onion – £0.20</li>
+      <li>1 tin chopped tomatoes – £0.40</li>
+      <li>1 tin kidney beans – £0.70</li>
+      <li>Chilli powder – £0.30</li>
+      <li>Rice – £1.00</li>
+    </ul>
+    <h4>Method</h4>
+    <ol>
+      <li>Fry onion and mince.</li>
+      <li>Add tomatoes, beans, chilli powder.</li>
+      <li>Simmer 20 minutes.</li>
+      <li>Serve with boiled rice.</li>
+    </ol>
+  </div>
+
+<!-- Subpages for recipes -->
+
+<!-- Spaghetti Bolognese Page -->
+<section id="spaghetti-bolognese-page">
+<h2>Spaghetti Bolognese (£4.20)</h2>
+<p><strong>Feeds:</strong> 4 &nbsp; | &nbsp; <strong>Prep:</strong> 10 mins &nbsp; | &nbsp; <strong>Cook:</strong> 25 mins</p>
+<h3>Ingredients</h3>
+<ul>
+<li>500g spaghetti – £0.70</li>
+<li>300g frozen mince – £1.60</li>
+<li>1 onion – £0.20</li>
+<li>2 tins chopped tomatoes – £0.80</li>
+<li>1 stock cube – £0.10</li>
+<li>Mixed herbs – £0.10</li>
+</ul>
+<h3>Method</h3>
+<ol>
+<li>Boil spaghetti according to packet instructions.</li>
+<li>Fry onion, add mince, cook until browned.</li>
+<li>Add tomatoes, stock cube, herbs; simmer 15 minutes.</li>
+<li>Mix with spaghetti and serve hot.</li>
+</ol>
+</section>
+
+<!-- Chicken & Veg Traybake Page -->
+<section id="chicken-traybake-page">
+<h2>Chicken & Veg Traybake (£3.80)</h2>
+<p><strong>Feeds:</strong> 4 &nbsp; | &nbsp; <strong>Prep:</strong> 10 mins &nbsp; | &nbsp; <strong>Cook:</strong> 40 mins</p>
+<h3>Ingredients</h3>
+<ul>
+<li>4 chicken thighs – £1.80</li>
+<li>4 potatoes – £0.50</li>
+<li>3 carrots – £0.30</li>
+<li>1 onion – £0.20</li>
+<li>Oil & seasoning – £0.20</li>
+</ul>
+<h3>Method</h3>
+<ol>
+<li>Preheat oven to 200°C.</li>
+<li>Chop veg; spread evenly in a baking tray.</li>
+<li>Place chicken on top; drizzle oil; season well.</li>
+<li>Bake 40 minutes until golden and cooked.</li>
+</ol>
+</section>
+
+<!-- Lentil & Veg Curry Page -->
+<section id="lentil-curry-page">
+<h2>Lentil & Veg Curry (£2.90)</h2>
+<p><strong>Feeds:</strong> 4 &nbsp; | &nbsp; <strong>Prep:</strong> 10 mins &nbsp; | &nbsp; <strong>Cook:</strong> 25 mins</p>
+<h3>Ingredients</h3>
+<ul>
+<li>300g red lentils – £0.70</li>
+<li>1 onion – £0.20</li>
+<li>1 bag frozen mixed veg – £1.00</li>
+<li>1 tin coconut milk – £0.80</li>
+<li>Curry powder – £0.20</li>
+</ul>
+<h3>Method</h3>
+<ol>
+<li>Rinse lentils thoroughly.</li>
+<li>Fry onion with curry powder until fragrant.</li>
+<li>Add lentils, coconut milk, 400ml water.</li>
+<li>Add veg; simmer 20 mins until thickened.</li>
+</ol>
+</section>
+
+</body>
+</html>
